@@ -1,5 +1,5 @@
 <h1 data-importer="text" align="center">Hi</h1>
-<h3 data-importer="text" align="left">Welcome to Thirdwick. I build whatever I want and I release it here. I just want to make things, and I love doing it. I do use AI because how I make something isn't more important to me that making it.</h3>
+<h3 data-importer="text" align="left">Welcome to Thirdwick. I build whatever I want and I release it here. I just want to make things, and I love doing it. I do use AI because how I make something isn't more important to me than making it.</h3>
 <h3 data-importer="text" align="center" href="www.thirdwick.com">www.thirdwick.com</h3>
 
 ###
